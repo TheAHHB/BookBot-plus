@@ -176,3 +176,8 @@ Built as a learning project while following the [Boot.dev](https://www.boot.dev/
 **Author:** [TheAHHB](https://github.com/TheAHHB)
 
 **Repository:** [BookBot-plus](https://github.com/TheAHHB/BookBot-plus)
+
+## License
+
+This project is licensed under the MIT License.
+See the [LICENSE](LICENSE) file for details.
