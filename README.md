@@ -1,3 +1,23 @@
+
+<div align="center">
+
+```text
+ ____              _    ____        _
+| __ )  ___   ___ | | _| __ )  ___ | |_
+|  _ \ / _ \ / _ \| |/ /  _ \ / _ \| __|
+| |_) | (_) | (_) |   <| |_) | (_) | |_
+|____/ \___/ \___/|_|\_\____/ \___/ \__|
+
+          BOOKBOT PLUS
+       Simple Book & Text Analyzer
+```
+
+**A simple Python-based book and text analyzer.**
+
+</div>
+
+---
+
 # BookBot Plus
 
 A simple Python command-line application that analyzes text files and generates a report containing word counts and character frequencies.
