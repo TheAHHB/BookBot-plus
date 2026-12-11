@@ -171,6 +171,11 @@ This project helped me practice fundamental Python concepts, including:
 
 Built as a learning project while following the [Boot.dev](https://www.boot.dev/) Python curriculum.
 
+### Supported Platforms
+- macOS (Intel and Apple Silicon)(You may need to recompile the commend file)
+- Windows
+- Linux
+
 ---
 
 **Author:** [TheAHHB](https://github.com/TheAHHB)
